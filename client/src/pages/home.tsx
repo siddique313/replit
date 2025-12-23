@@ -30,7 +30,7 @@ export default function Home() {
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto font-light tracking-wide">
             The premier destination for indoor Cricket & Futsal. 
-            <span className="block mt-2 text-white font-medium">Book your slot now. Play like a pro.</span>
+            <span className="block mt-2 text-white font-medium">Book your slot now.</span>
           </p>
         </motion.div>
 
